@@ -1,0 +1,7 @@
+Name: Tags
+Type: FolderType
+Children:
+- File: Controller_Tags/Controller_Tags.yaml
+- File: Program_HMI_Logic/Program_HMI_Logic.yaml
+- File: Program_Motion_Control/Program_Motion_Control.yaml
+- File: Program_Position_Counting/Program_Position_Counting.yaml

@@ -1,0 +1,12 @@
+C:\Users\arugh\Documents\Rockwell Automation\FactoryTalk Optix\Projects\HMIProject\ProjectFiles\NetSolution\bin\HMIProject.deps.json
+C:\Users\arugh\Documents\Rockwell Automation\FactoryTalk Optix\Projects\HMIProject\ProjectFiles\NetSolution\bin\HMIProject.dll
+C:\Users\arugh\Documents\Rockwell Automation\FactoryTalk Optix\Projects\HMIProject\ProjectFiles\NetSolution\bin\HMIProject.pdb
+C:\Users\arugh\Documents\Rockwell Automation\FactoryTalk Optix\Projects\HMIProject\ProjectFiles\NetSolution\obj\Debug\HMIProject.csproj.AssemblyReference.cache
+C:\Users\arugh\Documents\Rockwell Automation\FactoryTalk Optix\Projects\HMIProject\ProjectFiles\NetSolution\obj\Debug\HMIProject.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\arugh\Documents\Rockwell Automation\FactoryTalk Optix\Projects\HMIProject\ProjectFiles\NetSolution\obj\Debug\HMIProject.AssemblyInfoInputs.cache
+C:\Users\arugh\Documents\Rockwell Automation\FactoryTalk Optix\Projects\HMIProject\ProjectFiles\NetSolution\obj\Debug\HMIProject.AssemblyInfo.cs
+C:\Users\arugh\Documents\Rockwell Automation\FactoryTalk Optix\Projects\HMIProject\ProjectFiles\NetSolution\obj\Debug\HMIProject.csproj.CoreCompileInputs.cache
+C:\Users\arugh\Documents\Rockwell Automation\FactoryTalk Optix\Projects\HMIProject\ProjectFiles\NetSolution\obj\Debug\HMIProject.dll
+C:\Users\arugh\Documents\Rockwell Automation\FactoryTalk Optix\Projects\HMIProject\ProjectFiles\NetSolution\obj\Debug\refint\HMIProject.dll
+C:\Users\arugh\Documents\Rockwell Automation\FactoryTalk Optix\Projects\HMIProject\ProjectFiles\NetSolution\obj\Debug\HMIProject.pdb
+C:\Users\arugh\Documents\Rockwell Automation\FactoryTalk Optix\Projects\HMIProject\ProjectFiles\NetSolution\obj\Debug\ref\HMIProject.dll

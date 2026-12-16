@@ -1,0 +1,27 @@
+Name: Controller Tags
+Type: FolderType
+Children:
+- Name: ESTOP_OK
+  Type: RAEtherNetIPTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "ESTOP_OK"
+- Name: HMI_Motion_Control_Display
+  Type: RAEtherNetIPTag
+  DataType: Int32
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "HMI_Motion_Control_Display"
+- Name: HMI_PARM_DISPLAY_ENABLE
+  Type: RAEtherNetIPTag
+  DataType: Int32
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "HMI_PARM_DISPLAY_ENABLE"

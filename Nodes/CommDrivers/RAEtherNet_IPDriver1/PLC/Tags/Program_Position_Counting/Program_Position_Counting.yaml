@@ -1,0 +1,11 @@
+Name: 'Program:Position_Counting'
+Type: FolderType
+Children:
+- Name: out_absolute_position
+  Type: RAEtherNetIPTag
+  DataType: Float
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "Program:Position_Counting.out_absolute_position"
