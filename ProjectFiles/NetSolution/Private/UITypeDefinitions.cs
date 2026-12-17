@@ -16,7 +16,7 @@ public class IsoscelesTriangle : FTOptix.UI.ScaleLayout
 }
 
 [MapType(NamespaceUri = "HMIProject", Guid = "6bc0bec1fa1575851350bded0e56997b")]
-public class TextBox : FTOptix.UI.TextBox
+public class LargeTextbox : FTOptix.UI.TextBox
 {
 }
 
@@ -67,5 +67,10 @@ public class DriveStatusPanelLabel : FTOptix.UI.Label
 
 [MapType(NamespaceUri = "HMIProject", Guid = "b162131a7fbe04c3c10a7ac1007b985d")]
 public class DriveStateTextBGRect : FTOptix.UI.Rectangle
+{
+}
+
+[MapType(NamespaceUri = "HMIProject", Guid = "85ca2755ecae242eea4742b972bb4da3")]
+public class ColorChangingLabel : FTOptix.UI.Label
 {
 }

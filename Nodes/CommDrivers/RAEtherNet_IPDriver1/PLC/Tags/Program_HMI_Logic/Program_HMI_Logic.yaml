@@ -1,14 +1,22 @@
 Name: 'Program:HMI_Logic'
 Type: FolderType
 Children:
-- Name: battery_voltage
+- Name: flood_light_pb_ons
   Type: RAEtherNetIPTag
-  DataType: Float
+  DataType: Boolean
   Children:
   - Name: SymbolName
     Type: BaseDataVariableType
     DataType: String
-    Value: "Program:HMI_Logic.battery_voltage"
+    Value: "Program:HMI_Logic.flood_light_pb_ons"
+- Name: flood_light_pb_ons_output
+  Type: RAEtherNetIPTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "Program:HMI_Logic.flood_light_pb_ons_output"
 - Name: flood_light_on
   Type: RAEtherNetIPTag
   DataType: Boolean
@@ -26,22 +34,14 @@ Children:
     Type: BaseDataVariableType
     DataType: String
     Value: "Program:HMI_Logic.flood_light_pb"
-- Name: flood_light_pb_ons
+- Name: battery_voltage
   Type: RAEtherNetIPTag
-  DataType: Boolean
+  DataType: Float
   Children:
   - Name: SymbolName
     Type: BaseDataVariableType
     DataType: String
-    Value: "Program:HMI_Logic.flood_light_pb_ons"
-- Name: flood_light_pb_ons_output
-  Type: RAEtherNetIPTag
-  DataType: Boolean
-  Children:
-  - Name: SymbolName
-    Type: BaseDataVariableType
-    DataType: String
-    Value: "Program:HMI_Logic.flood_light_pb_ons_output"
+    Value: "Program:HMI_Logic.battery_voltage"
 - Name: in_battery_voltage_raw
   Type: RAEtherNetIPTag
   DataType: Int32

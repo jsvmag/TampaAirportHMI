@@ -3,6 +3,8 @@ using UAManagedCore;
 using FTOptix.NetLogic;
 using FTOptix.UI;
 using FTOptix.Alarm;
+using FTOptix.EventLogger;
+using FTOptix.Store;
 #endregion
 
 public class AlarmGridLogic : BaseNetLogic

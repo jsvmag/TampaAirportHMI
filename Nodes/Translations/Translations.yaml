@@ -9,7 +9,7 @@ Children:
   Value: 
    {
     "Type": 12,
-    "Dimensions": [15,2],
+    "Dimensions": [18,2],
     "Body": [
      "","en-US",
      "Timestamp","Timestamp",
@@ -25,6 +25,9 @@ Children:
      "Message","Message",
      "Acked","Acked",
      "Confirmed","Confirmed",
-     "Severity","Severity"
+     "Severity","Severity",
+     "ConfirmationDialogDisplayName","Confirmation Dialog",
+     "ConfirmFromConfirmationDialog","Confirm",
+     "Cancel","Cancel"
     ]
    }

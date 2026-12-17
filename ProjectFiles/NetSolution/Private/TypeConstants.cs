@@ -12,7 +12,7 @@ namespace HMIProject
         private static readonly int namespaceIndex = NamespaceMapProvider.GetNamespaceIndex("HMIProject");
         public static readonly NodeId MainWindow = new NodeId(namespaceIndex, new Guid("01a7e8933afd7c95fe894b0859308138"));
         public static readonly NodeId IsoscelesTriangle = new NodeId(namespaceIndex, new Guid("4651aa4c11a944b994f433bc03947de0"));
-        public static readonly NodeId TextBox = new NodeId(namespaceIndex, new Guid("6bc0bec1fa1575851350bded0e56997b"));
+        public static readonly NodeId LargeTextbox = new NodeId(namespaceIndex, new Guid("6bc0bec1fa1575851350bded0e56997b"));
         public static readonly NodeId Main_Screen = new NodeId(namespaceIndex, new Guid("1489354ab0d0deb279d16f0b2bbf5ea6"));
         public static readonly NodeId Alarms_Screen = new NodeId(namespaceIndex, new Guid("b0dc95c13bc4a0d4aee299d648eb57a2"));
         public static readonly NodeId DriveStatus_Screen = new NodeId(namespaceIndex, new Guid("5008570bf940932dd8cea261e09657a1"));
@@ -23,6 +23,7 @@ namespace HMIProject
         public static readonly NodeId ActivationBtn = new NodeId(namespaceIndex, new Guid("1bc20298123709fa7c86632b5efce7bd"));
         public static readonly NodeId DriveStatusPanelLabel = new NodeId(namespaceIndex, new Guid("eb890a907f7bf869aadab805225cc5cc"));
         public static readonly NodeId DriveStateTextBGRect = new NodeId(namespaceIndex, new Guid("b162131a7fbe04c3c10a7ac1007b985d"));
+        public static readonly NodeId ColorChangingLabel = new NodeId(namespaceIndex, new Guid("85ca2755ecae242eea4742b972bb4da3"));
     }
 
     public static class VariableTypes

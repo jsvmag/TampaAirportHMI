@@ -203,7 +203,7 @@ Children:
         Type: BaseDataVariableType
         DataType: FontWeightEnum
         Value: 700
-    - Name: HeaderSquare
+    - Name: Generic
       Type: ButtonStyle
       Children:
       - Name: Color
@@ -213,6 +213,18 @@ Children:
       - Name: BorderWidth
         Type: BaseDataVariableType
         DataType: Size
+      - Name: TextColor
+        Type: BaseDataVariableType
+        DataType: Color
+        Value: "#f8f8f8"
+      - Name: FontSize
+        Type: BaseDataVariableType
+        DataType: Size
+        Value: 16.0
+      - Name: FontWeight
+        Type: BaseDataVariableType
+        DataType: FontWeightEnum
+        Value: 700
     - Name: GreenSmallRectangular
       Type: ButtonStyle
       Children:
@@ -611,7 +623,7 @@ Children:
         Type: BaseVariableType
         DataType: Size
         ModellingRule: Optional
-        Value: 56.0
+        Value: 60.0
       - Name: HorizontalAlignment
         Type: BaseVariableType
         DataType: HorizontalAlignment
@@ -731,7 +743,7 @@ Children:
             Type: BaseVariableType
             DataType: Size
             ModellingRule: Optional
-            Value: 40.0
+            Value: 44.0
           - Name: ImagePath
             Type: BaseDataVariableType
             DataType: ResourceUri
@@ -823,7 +835,7 @@ Children:
             Type: BaseDataVariableType
             DataType: String
             ModellingRule: Optional
-            Value: "HeaderSquare"
+            Value: "Generic"
         - Name: HorizontalGap
           Type: BaseDataVariableType
           DataType: Size
@@ -860,7 +872,7 @@ Children:
             Type: BaseVariableType
             DataType: Size
             ModellingRule: Optional
-            Value: 40.0
+            Value: 44.0
           - Name: ImagePath
             Type: BaseDataVariableType
             DataType: ResourceUri
@@ -890,7 +902,7 @@ Children:
             Type: BaseDataVariableType
             DataType: String
             ModellingRule: Optional
-            Value: "HeaderSquare"
+            Value: "Generic"
           - Name: MouseClickEventHandler1
             Type: EventHandler
             Children:
@@ -1036,7 +1048,7 @@ Children:
           Type: BaseVariableType
           DataType: Size
           ModellingRule: Optional
-          Value: 40.0
+          Value: 44.0
         - Name: Height
           Type: BaseVariableType
           DataType: Size
@@ -1061,7 +1073,7 @@ Children:
             - Name: DynamicLink
               Type: DynamicLink
               DataType: NodePath
-              Value: "{AlarmPanelDropDown}@NodeId"
+              Value: "{PanelLoaderWithBack}/Panel@NodeId"
           - Name: Appearance
             Type: BaseVariableType
             DataType: String
@@ -1080,7 +1092,6 @@ Children:
             Type: BaseDataVariableType
             DataType: DropDownButtonAnimationTypeEnum
             ModellingRule: Optional
-            Value: 1
           - Name: HorizontalAlignment
             Type: BaseVariableType
             DataType: HorizontalAlignment
@@ -1170,7 +1181,7 @@ Children:
             Type: BaseDataVariableType
             DataType: String
             ModellingRule: Optional
-            Value: "HeaderSquare"
+            Value: "Generic"
           - Name: Text
             Type: BaseDataVariableType
             DataType: LocalizedText
@@ -1512,7 +1523,7 @@ Children:
       - Name: Panel
         Type: NodePointer
         DataType: NodeId
-        Value: "/Objects/HMIProject/UI/Screens/Main_Screen"
+        Value: "/Objects/HMIProject/UI/Screens/DriveStatus_Screen"
         Children:
         - Name: Kind
           Type: PropertyType

@@ -8,19 +8,19 @@
     "net8.0": []
   },
   "packageFolders": {
-    "C:\\Users\\arugh\\.nuget\\packages\\": {}
+    "C:\\Users\\N231M\\.nuget\\packages\\": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\arugh\\Documents\\Rockwell Automation\\FactoryTalk Optix\\Projects\\HMIProject\\ProjectFiles\\NetSolution\\HMIProject.csproj",
+      "projectUniqueName": "C:\\Users\\N231M\\OneDrive\\Documents\\Rockwell Automation\\FactoryTalk Optix\\Projects\\HMIProject\\ProjectFiles\\NetSolution\\HMIProject.csproj",
       "projectName": "HMIProject",
-      "projectPath": "C:\\Users\\arugh\\Documents\\Rockwell Automation\\FactoryTalk Optix\\Projects\\HMIProject\\ProjectFiles\\NetSolution\\HMIProject.csproj",
-      "packagesPath": "C:\\Users\\arugh\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\arugh\\Documents\\Rockwell Automation\\FactoryTalk Optix\\Projects\\HMIProject\\ProjectFiles\\NetSolution\\obj\\",
+      "projectPath": "C:\\Users\\N231M\\OneDrive\\Documents\\Rockwell Automation\\FactoryTalk Optix\\Projects\\HMIProject\\ProjectFiles\\NetSolution\\HMIProject.csproj",
+      "packagesPath": "C:\\Users\\N231M\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\N231M\\OneDrive\\Documents\\Rockwell Automation\\FactoryTalk Optix\\Projects\\HMIProject\\ProjectFiles\\NetSolution\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
-        "C:\\Users\\arugh\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        "C:\\Users\\N231M\\AppData\\Roaming\\NuGet\\NuGet.Config"
       ],
       "originalTargetFrameworks": [
         "net8.0"
@@ -64,7 +64,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\Rockwell Automation\\FactoryTalk Optix\\Studio 1.7.5.13\\Tools\\DotNetSdk\\sdk\\8.0.415/PortableRuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\Rockwell Automation\\FactoryTalk Optix\\Studio 1.7.4.32\\Tools\\DotNetSdk\\sdk\\8.0.415/PortableRuntimeIdentifierGraph.json"
       }
     }
   }

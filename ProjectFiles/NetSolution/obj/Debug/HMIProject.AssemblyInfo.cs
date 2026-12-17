@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("HMIProject")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+29e17978a0b9c47c499bbbb4b784a36be5b07d58")]
 [assembly: System.Reflection.AssemblyProductAttribute("HMIProject")]
 [assembly: System.Reflection.AssemblyTitleAttribute("HMIProject")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

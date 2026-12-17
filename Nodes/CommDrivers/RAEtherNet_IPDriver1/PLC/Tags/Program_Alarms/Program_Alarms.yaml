@@ -1,0 +1,11 @@
+Name: 'Program:Alarms'
+Type: FolderType
+Children:
+- Name: out_drive_comm_ok
+  Type: RAEtherNetIPTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "Program:Alarms.out_drive_comm_ok"

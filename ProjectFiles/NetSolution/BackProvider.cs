@@ -11,6 +11,8 @@ using FTOptix.OPCUAServer;
 using FTOptix.RAEtherNetIP;
 using FTOptix.CommunicationDriver;
 using FTOptix.Alarm;
+using FTOptix.EventLogger;
+using FTOptix.Store;
 #endregion
 
 public class BackProvider : BaseNetLogic

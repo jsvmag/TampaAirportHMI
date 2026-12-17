@@ -82,5 +82,10 @@
                 <NodeId namespaceUri="HMIProject" guid="b162131a7fbe04c3c10a7ac1007b985d" />
             </TargetType>
         </TypeMapping>
+        <TypeMapping>
+            <TargetType>
+                <NodeId namespaceUri="HMIProject" guid="85ca2755ecae242eea4742b972bb4da3" />
+            </TargetType>
+        </TypeMapping>
     </TypeMappings>
 </Module>

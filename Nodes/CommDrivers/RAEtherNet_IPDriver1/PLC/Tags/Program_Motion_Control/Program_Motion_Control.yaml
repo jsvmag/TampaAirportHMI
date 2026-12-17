@@ -1,6 +1,175 @@
 Name: 'Program:Motion_Control'
 Type: FolderType
 Children:
+- Name: target_position
+  Type: RAEtherNetIPTag
+  DataType: Int32
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "Program:Motion_Control.target_position"
+- Name: target_speed
+  Type: RAEtherNetIPTag
+  DataType: Int32
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "Program:Motion_Control.target_speed"
+- Name: start_move
+  Id: g=10a36de468c8da8dddc292496396a0c4
+  Type: RAEtherNetIPTag
+  DataType: Int16
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "Program:Motion_Control.start_move"
+- Name: target_decel
+  Type: RAEtherNetIPTag
+  DataType: Float
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "Program:Motion_Control.target_decel"
+- Name: target_accel
+  Type: RAEtherNetIPTag
+  DataType: Float
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "Program:Motion_Control.target_accel"
+- Name: target_position1
+  Type: RAEtherNetIPTag
+  DataType: Int32
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "Program:Motion_Control.target_position1"
+- Name: target_speed1
+  Type: RAEtherNetIPTag
+  DataType: Int32
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "Program:Motion_Control.target_speed1"
+- Name: target_decel1
+  Type: RAEtherNetIPTag
+  DataType: Float
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "Program:Motion_Control.target_decel1"
+- Name: target_accel1
+  Type: RAEtherNetIPTag
+  DataType: Float
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "Program:Motion_Control.target_accel1"
+- Name: target_position2
+  Type: RAEtherNetIPTag
+  DataType: Int32
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "Program:Motion_Control.target_position2"
+- Name: target_speed2
+  Type: RAEtherNetIPTag
+  DataType: Int32
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "Program:Motion_Control.target_speed2"
+- Name: target_accel2
+  Type: RAEtherNetIPTag
+  DataType: Float
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "Program:Motion_Control.target_accel2"
+- Name: target_decel2
+  Type: RAEtherNetIPTag
+  DataType: Float
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "Program:Motion_Control.target_decel2"
+- Name: target_pos_low_lim
+  Type: RAEtherNetIPTag
+  DataType: Float
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "Program:Motion_Control.target_pos_low_lim"
+- Name: target_pos_high_lim
+  Type: RAEtherNetIPTag
+  DataType: Float
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "Program:Motion_Control.target_pos_high_lim"
+- Name: goto_position_select
+  Id: g=2a460b9d0ffd3559b599575e4caf8d47
+  Type: RAEtherNetIPTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "Program:Motion_Control.goto_position_select"
+- Name: goto_e_pos_select
+  Id: g=35dc7f535946ea54747aa181f2df1361
+  Type: RAEtherNetIPTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "Program:Motion_Control.goto_e_pos_select"
+- Name: goto_w_pos_select
+  Id: g=196d8e86de0098868eed46fd7e5b5ea8
+  Type: RAEtherNetIPTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "Program:Motion_Control.goto_w_pos_select"
+- Name: cycle_on
+  Id: g=aa9d83fb86c1e4267fdfcc57b08004ff
+  Type: RAEtherNetIPTag
+  DataType: Boolean
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "Program:Motion_Control.cycle_on"
+  - Name: ArrayUpdateMode
+    Type: BaseDataVariableType
+    DataType: TagArrayUpdateMode
+- Name: dwell_time
+  Id: g=7875cf5e9d45ff3e6afb90f434007c4e
+  Type: RAEtherNetIPTag
+  DataType: Int32
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "Program:Motion_Control.dwell_time"
 - Name: cycle_ctu
   Type: COUNTER
   DataType: COUNTER
@@ -12,6 +181,7 @@ Children:
   - Name: BlockRead
     Type: BaseDataVariableType
     DataType: Boolean
+    Value: true
   - Name: PRE
     Id: g=17dd91b125e9c7e88fec7752f04764ab
     Type: RAEtherNetIPTag
@@ -70,63 +240,6 @@ Children:
       Type: BaseDataVariableType
       DataType: String
       Value: "Program:Motion_Control.cycle_ctu.UN"
-- Name: cycle_on
-  Id: g=aa9d83fb86c1e4267fdfcc57b08004ff
-  Type: RAEtherNetIPTag
-  DataType: Boolean
-  Children:
-  - Name: SymbolName
-    Type: BaseDataVariableType
-    DataType: String
-    Value: "Program:Motion_Control.cycle_on"
-  - Name: ArrayUpdateMode
-    Type: BaseDataVariableType
-    DataType: TagArrayUpdateMode
-- Name: dwell_time
-  Id: g=7875cf5e9d45ff3e6afb90f434007c4e
-  Type: RAEtherNetIPTag
-  DataType: Int32
-  Children:
-  - Name: SymbolName
-    Type: BaseDataVariableType
-    DataType: String
-    Value: "Program:Motion_Control.dwell_time"
-- Name: goto_e_pos_select
-  Id: g=35dc7f535946ea54747aa181f2df1361
-  Type: RAEtherNetIPTag
-  DataType: Boolean
-  Children:
-  - Name: SymbolName
-    Type: BaseDataVariableType
-    DataType: String
-    Value: "Program:Motion_Control.goto_e_pos_select"
-- Name: goto_position_select
-  Id: g=2a460b9d0ffd3559b599575e4caf8d47
-  Type: RAEtherNetIPTag
-  DataType: Boolean
-  Children:
-  - Name: SymbolName
-    Type: BaseDataVariableType
-    DataType: String
-    Value: "Program:Motion_Control.goto_position_select"
-- Name: goto_w_pos_select
-  Id: g=196d8e86de0098868eed46fd7e5b5ea8
-  Type: RAEtherNetIPTag
-  DataType: Boolean
-  Children:
-  - Name: SymbolName
-    Type: BaseDataVariableType
-    DataType: String
-    Value: "Program:Motion_Control.goto_w_pos_select"
-- Name: hmi_abort_move
-  Id: g=d81c08ecabd4b6658a1ac5508d0e7af4
-  Type: RAEtherNetIPTag
-  DataType: Boolean
-  Children:
-  - Name: SymbolName
-    Type: BaseDataVariableType
-    DataType: String
-    Value: "Program:Motion_Control.hmi_abort_move"
 - Name: hmi_continuous_cycle
   Id: g=0697c3150c2bc489956f975cbe3fff42
   Type: RAEtherNetIPTag
@@ -136,124 +249,12 @@ Children:
     Type: BaseDataVariableType
     DataType: String
     Value: "Program:Motion_Control.hmi_continuous_cycle"
-- Name: start_move
-  Id: g=10a36de468c8da8dddc292496396a0c4
+- Name: hmi_abort_move
+  Id: g=d81c08ecabd4b6658a1ac5508d0e7af4
   Type: RAEtherNetIPTag
-  DataType: Int16
+  DataType: Boolean
   Children:
   - Name: SymbolName
     Type: BaseDataVariableType
     DataType: String
-    Value: "Program:Motion_Control.start_move"
-- Name: target_accel
-  Type: RAEtherNetIPTag
-  DataType: Float
-  Children:
-  - Name: SymbolName
-    Type: BaseDataVariableType
-    DataType: String
-    Value: "Program:Motion_Control.target_accel"
-- Name: target_accel1
-  Type: RAEtherNetIPTag
-  DataType: Float
-  Children:
-  - Name: SymbolName
-    Type: BaseDataVariableType
-    DataType: String
-    Value: "Program:Motion_Control.target_accel1"
-- Name: target_accel2
-  Type: RAEtherNetIPTag
-  DataType: Float
-  Children:
-  - Name: SymbolName
-    Type: BaseDataVariableType
-    DataType: String
-    Value: "Program:Motion_Control.target_accel2"
-- Name: target_decel
-  Type: RAEtherNetIPTag
-  DataType: Float
-  Children:
-  - Name: SymbolName
-    Type: BaseDataVariableType
-    DataType: String
-    Value: "Program:Motion_Control.target_decel"
-- Name: target_decel1
-  Type: RAEtherNetIPTag
-  DataType: Float
-  Children:
-  - Name: SymbolName
-    Type: BaseDataVariableType
-    DataType: String
-    Value: "Program:Motion_Control.target_decel1"
-- Name: target_decel2
-  Type: RAEtherNetIPTag
-  DataType: Float
-  Children:
-  - Name: SymbolName
-    Type: BaseDataVariableType
-    DataType: String
-    Value: "Program:Motion_Control.target_decel2"
-- Name: target_position
-  Type: RAEtherNetIPTag
-  DataType: Int32
-  Children:
-  - Name: SymbolName
-    Type: BaseDataVariableType
-    DataType: String
-    Value: "Program:Motion_Control.target_position"
-- Name: target_position1
-  Type: RAEtherNetIPTag
-  DataType: Int32
-  Children:
-  - Name: SymbolName
-    Type: BaseDataVariableType
-    DataType: String
-    Value: "Program:Motion_Control.target_position1"
-- Name: target_position2
-  Type: RAEtherNetIPTag
-  DataType: Int32
-  Children:
-  - Name: SymbolName
-    Type: BaseDataVariableType
-    DataType: String
-    Value: "Program:Motion_Control.target_position2"
-- Name: target_pos_high_lim
-  Type: RAEtherNetIPTag
-  DataType: Float
-  Children:
-  - Name: SymbolName
-    Type: BaseDataVariableType
-    DataType: String
-    Value: "Program:Motion_Control.target_pos_high_lim"
-- Name: target_pos_low_lim
-  Type: RAEtherNetIPTag
-  DataType: Float
-  Children:
-  - Name: SymbolName
-    Type: BaseDataVariableType
-    DataType: String
-    Value: "Program:Motion_Control.target_pos_low_lim"
-- Name: target_speed
-  Type: RAEtherNetIPTag
-  DataType: Int32
-  Children:
-  - Name: SymbolName
-    Type: BaseDataVariableType
-    DataType: String
-    Value: "Program:Motion_Control.target_speed"
-- Name: target_speed1
-  Type: RAEtherNetIPTag
-  DataType: Int32
-  Children:
-  - Name: SymbolName
-    Type: BaseDataVariableType
-    DataType: String
-    Value: "Program:Motion_Control.target_speed1"
-- Name: target_speed2
-  Type: RAEtherNetIPTag
-  DataType: Int32
-  Children:
-  - Name: SymbolName
-    Type: BaseDataVariableType
-    DataType: String
-    Value: "Program:Motion_Control.target_speed2"
+    Value: "Program:Motion_Control.hmi_abort_move"
