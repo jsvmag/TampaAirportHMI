@@ -1,6 +1,36 @@
 Name: Controller Tags
 Type: FolderType
 Children:
+- Name: 'Main_Drive:I'
+  Type: 'AB:ETHERNET_MODULE_DINT_104Bytes:I:0'
+  DataType: 'AB:ETHERNET_MODULE_DINT_104Bytes:I:0'
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "Main_Drive:I"
+  - Name: BlockRead
+    Type: BaseDataVariableType
+    DataType: Boolean
+    Value: true
+  - Name: Data
+    Type: RAEtherNetIPTag
+    DataType: Int32
+    ValueRank: OneDimension
+    ArrayDimensions: [26]
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "Main_Drive:I.Data"
+- Name: HMI_PARM_DISPLAY_ENABLE
+  Type: RAEtherNetIPTag
+  DataType: Int32
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "HMI_PARM_DISPLAY_ENABLE"
 - Name: ESTOP_OK
   Type: RAEtherNetIPTag
   DataType: Boolean
@@ -17,11 +47,3 @@ Children:
     Type: BaseDataVariableType
     DataType: String
     Value: "HMI_Motion_Control_Display"
-- Name: HMI_PARM_DISPLAY_ENABLE
-  Type: RAEtherNetIPTag
-  DataType: Int32
-  Children:
-  - Name: SymbolName
-    Type: BaseDataVariableType
-    DataType: String
-    Value: "HMI_PARM_DISPLAY_ENABLE"

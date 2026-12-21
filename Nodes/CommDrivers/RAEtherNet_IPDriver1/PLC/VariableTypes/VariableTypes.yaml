@@ -1,6 +1,22 @@
 Name: VariableTypes
 Type: FolderType
 Children:
+- Name: 'AB:ETHERNET_MODULE_DINT_104Bytes:I:0'
+  Id: g=e1a0880051d3d57677223b042909fcc9
+  Supertype: RAEtherNetIPTagStructure
+  DataType: 'AB:ETHERNET_MODULE_DINT_104Bytes:I:0'
+  ValueRank: Any
+  Children:
+  - Name: Data
+    Type: RAEtherNetIPTag
+    DataType: Int32
+    ValueRank: OneDimension
+    ArrayDimensions: [26]
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "Data"
 - Name: COUNTER
   Id: g=79112b4d0a5c0d8e736f9f32a6857314
   Supertype: RAEtherNetIPTagStructure

@@ -2,6 +2,34 @@ Name: DataTypes
 Type: FolderType
 Children:
 - Class: DataType
+  Name: 'AB:ETHERNET_MODULE_DINT_104Bytes:I:0'
+  Id: g=5c8892b0f4f22cdbe2f727db15854e1d
+  Supertype: Structure
+  StructDefinition: 
+   {
+    "Name": "AB:ETHERNET_MODULE_DINT_104Bytes:I:0",
+    "DataType": {
+     "IdType": 2,
+     "Id": "5c8892b0f4f22cdbe2f727db15854e1d",
+     "Namespace": 7
+    },
+    "Fields": [{
+      "Name": "Data",
+      "DataType": {
+       "Id": 6
+      },
+      "ValueRank": "OneDimension",
+      "ArrayDimensions": [26]
+     }]
+   }
+  DisplayName: {"LocaleId":"","Text":"AB:ETHERNET_MODULE_DINT_104Bytes:I:0"}
+  Children:
+  - Name: ns=0;Default Binary
+    Type: DataTypeEncodingType
+    ModellingRule: None
+    DisplayName: {"LocaleId":"","Text":"Default Binary"}
+    ReferenceType: HasEncoding
+- Class: DataType
   Name: COUNTER
   Id: g=f54bf67a451f80a8306060333cd2c1c4
   Supertype: Structure

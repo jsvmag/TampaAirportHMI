@@ -1,0 +1,27 @@
+Name: 'Program:Main_Drive'
+Type: FolderType
+Children:
+- Name: hmi_drive_symm_cur_lim
+  Type: RAEtherNetIPTag
+  DataType: Int32
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "Program:Main_Drive.hmi_drive_symm_cur_lim"
+- Name: hmi_drive_regen_cur_lim
+  Type: RAEtherNetIPTag
+  DataType: Int32
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "Program:Main_Drive.hmi_drive_regen_cur_lim"
+- Name: hmi_drive_motoring_cur_lim
+  Type: RAEtherNetIPTag
+  DataType: Int32
+  Children:
+  - Name: SymbolName
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "Program:Main_Drive.hmi_drive_motoring_cur_lim"

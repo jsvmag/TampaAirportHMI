@@ -12,7 +12,7 @@ Children:
   DataType: NodeId
   ValueRank: OneDimension
   ArrayDimensions: [0]
-- Name: FilePath
+- Name: Mode
   Type: BaseDataVariableType
-  DataType: AbsoluteResourceUri
-  Value: "file:///C:/Users/arugh/Documents/Tampa_Airport/LSD_Airport_Runway_250820.L5X"
+  DataType: FetchModes
+  Value: 1

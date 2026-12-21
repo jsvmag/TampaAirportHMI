@@ -24,11 +24,6 @@
         </TypeMapping>
         <TypeMapping>
             <TargetType>
-                <NodeId namespaceUri="HMIProject" guid="4651aa4c11a944b994f433bc03947de0" />
-            </TargetType>
-        </TypeMapping>
-        <TypeMapping>
-            <TargetType>
                 <NodeId namespaceUri="HMIProject" guid="6bc0bec1fa1575851350bded0e56997b" />
             </TargetType>
         </TypeMapping>
@@ -44,22 +39,17 @@
         </TypeMapping>
         <TypeMapping>
             <TargetType>
+                <NodeId namespaceUri="HMIProject" guid="1b51b6b5877c129944db4573414fb04c" />
+            </TargetType>
+        </TypeMapping>
+        <TypeMapping>
+            <TargetType>
                 <NodeId namespaceUri="HMIProject" guid="5008570bf940932dd8cea261e09657a1" />
             </TargetType>
         </TypeMapping>
         <TypeMapping>
             <TargetType>
                 <NodeId namespaceUri="HMIProject" guid="30693e63021d841a67251d32c9267619" />
-            </TargetType>
-        </TypeMapping>
-        <TypeMapping>
-            <TargetType>
-                <NodeId namespaceUri="HMIProject" guid="e7302611ddb860e703133ba14ffebd97" />
-            </TargetType>
-        </TypeMapping>
-        <TypeMapping>
-            <TargetType>
-                <NodeId namespaceUri="HMIProject" guid="1b51b6b5877c129944db4573414fb04c" />
             </TargetType>
         </TypeMapping>
         <TypeMapping>
@@ -80,6 +70,36 @@
         <TypeMapping>
             <TargetType>
                 <NodeId namespaceUri="HMIProject" guid="b162131a7fbe04c3c10a7ac1007b985d" />
+            </TargetType>
+        </TypeMapping>
+        <TypeMapping>
+            <TargetType>
+                <NodeId namespaceUri="HMIProject" guid="85ca2755ecae242eea4742b972bb4da3" />
+            </TargetType>
+        </TypeMapping>
+        <TypeMapping>
+            <TargetType>
+                <NodeId namespaceUri="HMIProject" guid="e7302611ddb860e703133ba14ffebd97" />
+            </TargetType>
+        </TypeMapping>
+        <TypeMapping>
+            <TargetType>
+                <NodeId namespaceUri="HMIProject" guid="9a96d0544743aec5069361c8867cbacc" />
+            </TargetType>
+        </TypeMapping>
+        <TypeMapping>
+            <TargetType>
+                <NodeId namespaceUri="HMIProject" guid="cac1fb672a3c41571edb6a87fc4f42a0" />
+            </TargetType>
+        </TypeMapping>
+        <TypeMapping>
+            <TargetType>
+                <NodeId namespaceUri="HMIProject" guid="63e3f6f8fa99b15d669e583dcd6cc878" />
+            </TargetType>
+        </TypeMapping>
+        <TypeMapping>
+            <TargetType>
+                <NodeId namespaceUri="HMIProject" guid="bbed859a4d8df2a886ec1a2caba205b1" />
             </TargetType>
         </TypeMapping>
     </TypeMappings>

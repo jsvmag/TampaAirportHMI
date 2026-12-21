@@ -10,23 +10,23 @@ public class MainWindow : FTOptix.UI.Window
 {
 }
 
-[MapType(NamespaceUri = "HMIProject", Guid = "4651aa4c11a944b994f433bc03947de0")]
-public class IsoscelesTriangle : FTOptix.UI.ScaleLayout
-{
-}
-
 [MapType(NamespaceUri = "HMIProject", Guid = "6bc0bec1fa1575851350bded0e56997b")]
-public class TextBox : FTOptix.UI.TextBox
+public class LargeTextbox : FTOptix.UI.TextBox
 {
 }
 
 [MapType(NamespaceUri = "HMIProject", Guid = "1489354ab0d0deb279d16f0b2bbf5ea6")]
-public class Main_Screen : FTOptix.UI.Screen
+public class Home_Screen : FTOptix.UI.Screen
 {
 }
 
 [MapType(NamespaceUri = "HMIProject", Guid = "b0dc95c13bc4a0d4aee299d648eb57a2")]
 public class Alarms_Screen : FTOptix.UI.Screen
+{
+}
+
+[MapType(NamespaceUri = "HMIProject", Guid = "1b51b6b5877c129944db4573414fb04c")]
+public class CenteredLabel : FTOptix.UI.Label
 {
 }
 
@@ -37,16 +37,6 @@ public class DriveStatus_Screen : FTOptix.UI.Screen
 
 [MapType(NamespaceUri = "HMIProject", Guid = "30693e63021d841a67251d32c9267619")]
 public class PanelRect : FTOptix.UI.Rectangle
-{
-}
-
-[MapType(NamespaceUri = "HMIProject", Guid = "e7302611ddb860e703133ba14ffebd97")]
-public class PopUpBox : FTOptix.UI.Dialog
-{
-}
-
-[MapType(NamespaceUri = "HMIProject", Guid = "1b51b6b5877c129944db4573414fb04c")]
-public class CenteredLabel : FTOptix.UI.Label
 {
 }
 
@@ -67,5 +57,35 @@ public class DriveStatusPanelLabel : FTOptix.UI.Label
 
 [MapType(NamespaceUri = "HMIProject", Guid = "b162131a7fbe04c3c10a7ac1007b985d")]
 public class DriveStateTextBGRect : FTOptix.UI.Rectangle
+{
+}
+
+[MapType(NamespaceUri = "HMIProject", Guid = "85ca2755ecae242eea4742b972bb4da3")]
+public class ColorChangingLabel : FTOptix.UI.Label
+{
+}
+
+[MapType(NamespaceUri = "HMIProject", Guid = "e7302611ddb860e703133ba14ffebd97")]
+public class CycleSetupPopup : FTOptix.UI.Dialog
+{
+}
+
+[MapType(NamespaceUri = "HMIProject", Guid = "9a96d0544743aec5069361c8867cbacc")]
+public class DriveStatusHelpPopup : FTOptix.UI.Dialog
+{
+}
+
+[MapType(NamespaceUri = "HMIProject", Guid = "cac1fb672a3c41571edb6a87fc4f42a0")]
+public class DescriptorLineLabel : FTOptix.UI.Label
+{
+}
+
+[MapType(NamespaceUri = "HMIProject", Guid = "63e3f6f8fa99b15d669e583dcd6cc878")]
+public class SmallTextbox : FTOptix.UI.TextBox
+{
+}
+
+[MapType(NamespaceUri = "HMIProject", Guid = "bbed859a4d8df2a886ec1a2caba205b1")]
+public class PDF_Screen : FTOptix.UI.Screen
 {
 }
