@@ -49,6 +49,11 @@
         </TypeMapping>
         <TypeMapping>
             <TargetType>
+                <NodeId namespaceUri="HMIProject" guid="bbed859a4d8df2a886ec1a2caba205b1" />
+            </TargetType>
+        </TypeMapping>
+        <TypeMapping>
+            <TargetType>
                 <NodeId namespaceUri="HMIProject" guid="30693e63021d841a67251d32c9267619" />
             </TargetType>
         </TypeMapping>
@@ -95,11 +100,6 @@
         <TypeMapping>
             <TargetType>
                 <NodeId namespaceUri="HMIProject" guid="63e3f6f8fa99b15d669e583dcd6cc878" />
-            </TargetType>
-        </TypeMapping>
-        <TypeMapping>
-            <TargetType>
-                <NodeId namespaceUri="HMIProject" guid="bbed859a4d8df2a886ec1a2caba205b1" />
             </TargetType>
         </TypeMapping>
     </TypeMappings>

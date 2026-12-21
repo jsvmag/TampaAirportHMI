@@ -35,6 +35,11 @@ public class DriveStatus_Screen : FTOptix.UI.Screen
 {
 }
 
+[MapType(NamespaceUri = "HMIProject", Guid = "bbed859a4d8df2a886ec1a2caba205b1")]
+public class PDF_Screen : FTOptix.UI.Screen
+{
+}
+
 [MapType(NamespaceUri = "HMIProject", Guid = "30693e63021d841a67251d32c9267619")]
 public class PanelRect : FTOptix.UI.Rectangle
 {
@@ -82,10 +87,5 @@ public class DescriptorLineLabel : FTOptix.UI.Label
 
 [MapType(NamespaceUri = "HMIProject", Guid = "63e3f6f8fa99b15d669e583dcd6cc878")]
 public class SmallTextbox : FTOptix.UI.TextBox
-{
-}
-
-[MapType(NamespaceUri = "HMIProject", Guid = "bbed859a4d8df2a886ec1a2caba205b1")]
-public class PDF_Screen : FTOptix.UI.Screen
 {
 }

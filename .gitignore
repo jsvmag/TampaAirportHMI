@@ -1,5 +1,3 @@
-./ProjectFiles/NetSolution
-
 /*
 !*.gitignore
 !*.gitattributes
@@ -9,9 +7,69 @@
 !Nodes/
 !ProjectFiles/
 !DesignTimeNodes/
-ProjectFiles/NetSolution/*.vs
-ProjectFiles/NetSolution/bin
-ProjectFiles/NetSolution/obj
-ProjectFiles/NetSolution/Private
-ProjectFiles/NetSolution/*.references
-ProjectFiles/UserDefinedModule.xml
+
+# ------------------------------------------------
+# Ignore runtime, build, and device-specific output
+# ------------------------------------------------
+
+# Common runtime/build folders
+bin/
+build/
+runtime/
+deploy/
+temp/
+tmp/
+
+# ApplicationFiles runtime content
+ApplicationFiles/Runtime/
+ApplicationFiles/Temp/
+ApplicationFiles/Logs/
+
+# Nodes runtime caches
+Nodes/Cache/
+Nodes/Temp/
+
+# ProjectFiles device-specific output
+ProjectFiles/DeviceConfigs/
+ProjectFiles/BuildOutput/
+
+# ------------------------------------------------
+# Sensitive materials (never commit)
+# ------------------------------------------------
+
+# Certificates / keys (OPC UA, MQTT, TLS)
+*.pem
+*.crt
+*.key
+*.pfx
+
+# Database files (SQLite, exports, etc.)
+*.db
+*.sqlite
+*.csv
+
+# ------------------------------------------------
+# Logs and temporary files
+# ------------------------------------------------
+*.log
+*.tmp
+
+# ------------------------------------------------
+# Backup bundles
+# ------------------------------------------------
+*.bak
+*.zip
+
+# ------------------------------------------------
+# IDE-generated caches
+# ------------------------------------------------
+.cache/
+.settings/
+.vscode/
+.idea/
+
+# ------------------------------------------------
+# OS-specific junk
+# ------------------------------------------------
+.DS_Store
+Thumbs.db
